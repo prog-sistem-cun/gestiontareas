@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Sistema de Gestión de tareas y Seguimiento de Lites (Ingenierias)</title>
+<script>
+  // Reenvía a la herramienta conservando el final del enlace (#coordinador, #equipo-...)
+  (function () {
+    var destino = "https://claude.ai/artifact/WyXRfc2t8FaWfK8aKAqbYd";
+    var h = location.hash;
+    if (h && !/^#[A-Za-z0-9-]+$/.test(h)) h = "";
+    location.replace(destino + h);
+  })();
+</script>
+<style>
+  body{margin:0;min-height:100vh;display:grid;place-items:center;font:16px/1.5 system-ui,sans-serif;background:#007433;color:#fff;text-align:center;padding:16px}
+  a{color:#91DC00;font-weight:600}
+</style>
+</head>
+<body>
+  <div>
+    <h1 style="font-size:22px">Sistema de Gestión de tareas y Seguimiento de Lites (Ingenierias)</h1>
+    <p>Abriendo la herramienta…</p>
+    <p>Si no se abre, <a id="ir" href="https://claude.ai/artifact/WyXRfc2t8FaWfK8aKAqbYd">haz clic aquí</a>.</p>
+  </div>
+  <script>
+    var h = location.hash;
+    if (/^#[A-Za-z0-9-]+$/.test(h)) document.getElementById("ir").href += h;
+  </script>
+</body>
+</html>
